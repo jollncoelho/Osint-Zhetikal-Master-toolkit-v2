@@ -1,5 +1,7 @@
 # 🕵️ Zhetikal OSINT Master-Toolkit v2
 
+[![PayPal](https://img.shields.io/badge/PayPal-buy%20me%20a%20coffee-00457C?logo=paypal&logoColor=white)](https://paypal.me/zelao77)
+
 > Annuaire interactif de **1 227 outils OSINT** classés en **24 catégories**, avec recherche
 > instantanée, filtres par type de ressource, favoris exportables et thème clair/sombre.
 
@@ -238,3 +240,9 @@ Utilisez le bouton **« Proposer »** de l'interface (issue GitHub pré-remplie)
 ---
 
 💀 *Stay Anonymous. Stay Smart.*
+
+---
+
+## ☕ Buy me a coffee / Offrir un café
+
+Mes outils sont gratuits et open source. Si l'un d'eux vous a fait gagner du temps, vous pouvez m'offrir un café via [paypal.me/zelao77](https://paypal.me/zelao77) — c'est optionnel, et ça fait toujours plaisir.
